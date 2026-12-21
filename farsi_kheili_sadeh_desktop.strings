@@ -67,8 +67,8 @@
 "lng_schedule_message" = "فرستادن در زمان مشخص";
 "lng_from_you" = "شما";
 "lng_deleted" = "حساب پاک‌شده";
-"lng_edited" = "عوض کردن‌شده";
-"lng_edited_date" = "عوض کردن‌شده: {date}";
+"lng_edited" = "عوض‌شده";
+"lng_edited_date" = "عوض‌شده: {date}";
 "lng_forwarded" = "فرستاده‌شده از {user}";
 "lng_forward_choose" = "فرستادن برای...";
 "lng_unread_bar#one" = "{count} پیام خوانده‌نشده";
@@ -114,7 +114,7 @@
 "lng_record_lock_delete" = "پاک کردن ضبط";
 "lng_record_lock_play" = "پخش ضبط";
 "lng_record_lock_pause" = "توقف پخش";
-"lng_record_cancel_recording" = "انصراف ضبط";
+"lng_record_cancel_recording" = "توقف ضبط";
 "lng_record_voice_tip" = "برای ضبط صدا نگه دارید. برای ویدیو کلیک کنید.";
 "lng_record_video_tip" = "برای ضبط ویدیو نگه دارید. برای صدا کلیک کنید.";
 "lng_in_dlg_photo" = "عکس";
@@ -180,7 +180,7 @@
 "lng_context_save_audio_file" = "ذخیره صدا...";
 "lng_context_save_audio" = "ذخیره پیام صوتی...";
 "lng_context_save_file" = "ذخیره فایل در کامپیوتر...";
-"lng_context_cancel_download" = "انصراف دانلود";
+"lng_context_cancel_download" = "توقف دانلود";
 "lng_context_show_in_folder" = "نمایش در پوشه";
 "lng_context_view_profile" = "دیدن صفحه کاربر";
 "lng_context_send_message" = "فرستادن پیام";
@@ -189,7 +189,7 @@
 "lng_context_new_window" = "باز کردن در پنجره جدید";
 "lng_context_forward_selected" = "فرستادن انتخاب‌شده‌ها";
 "lng_context_delete_selected" = "پاک کردن انتخاب‌شده‌ها";
-"lng_context_clear_selection" = "انصراف انتخاب";
+"lng_context_clear_selection" = "برداشتن انتخاب";
 "lng_context_save_images_selected" = "ذخیره انتخاب‌شده‌ها";
 "lng_context_save_documents_selected" = "دانلود انتخاب‌شده‌ها";
 "lng_context_noforwards_info_channel" = "کپی و فرستادن پیام در این کانال مجاز نیست.";
@@ -199,7 +199,7 @@
 "lng_selected_clear" = "انصراف";
 "lng_selected_delete" = "پاک کردن";
 "lng_selected_forward" = "فرستادن";
-"lng_selected_cancel_sure_this" = "آیا فرستادن فایل انصراف شود؟";
+"lng_selected_cancel_sure_this" = "آیا فرستادن فایل متوقف شود؟";
 "lng_attach_replace" = "جایگزین کردن فایل";
 "lng_code_block_header_copy" = "کپی";
 "lng_pinned_message" = "پیام سنجاق‌شده";
@@ -311,7 +311,7 @@
 "lng_call_video_incoming" = "تماس تصویری ورودی";
 "lng_call_missed" = "تماس بی‌جواب";
 "lng_call_video_missed" = "تماس تصویری بی‌جواب";
-"lng_call_cancelled" = "تماس انصرافشده";
+"lng_call_cancelled" = "تماس قطع‌شده";
 "lng_call_declined" = "تماس ردشده";
 "lng_call_ended_title" = "تماس تمام شد";
 "lng_call_microphone_off" = "میکروفون {user} خاموش است";

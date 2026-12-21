@@ -73,7 +73,7 @@
     <string name="Updating">دارد تازه می‌شود...</string>
     <string name="NewSecretChat">گفتگوی محرمانه</string>
     <string name="AwaitingEncryption">در انتظار آنلاین شدن %s...</string>
-    <string name="EncryptionRejected">گفتگوی مخفی انصراف شد</string>
+    <string name="EncryptionRejected">گفتگوی مخفی قطع شد</string>
     <string name="EncryptionProcessing">در حال امن‌سازی گفتگو...</string>
     <string name="EncryptedChatStartedOutgoing">%s وارد گفتگوی مخفی شما شد.</string>
     <string name="EncryptedChatStartedIncoming">شما وارد گفتگوی مخفی شدید.</string>
@@ -270,7 +270,7 @@
     <string name="DescriptionMore">بیشتر</string>
     <string name="PinnedMessage">پیام سنجاق‌شده</string>
     <string name="PreviousPinnedMessage">پیام قبلی</string>
-    <string name="EditedMessage">عوض کردن‌شده</string>
+    <string name="EditedMessage">عوض‌شده</string>
     <string name="EditMessage">تغییر پیام</string>
     <string name="SavedMessages">پیام‌های ذخیره من</string>
     <string name="ChatYourSelfName">شما</string>
@@ -810,12 +810,12 @@
     <string name="CallMessageVideoOutgoing">تماس تصویری خروجی</string>
     <string name="CallMessageVideoIncoming">تماس تصویری ورودی</string>
     <string name="CallMessageIncomingMissed">تماس بی‌جواب</string>
-    <string name="CallMessageOutgoingMissed">تماس انصراف شد</string>
+    <string name="CallMessageOutgoingMissed">تماس قطع شد</string>
     <string name="CallMessageIncomingDeclined">تماس ردشده</string>
     <string name="CallMessageIncomingConferenceMissed">تماس بی‌جواب</string>
     <string name="CallMessageVideoIncomingConferenceMissed">تماس تصویری بی‌جواب</string>
     <string name="CallMessageVideoIncomingMissed">تماس تصویری بی‌جواب</string>
-    <string name="CallMessageVideoOutgoingMissed">تماس تصویری انصراف شد</string>
+    <string name="CallMessageVideoOutgoingMissed">تماس تصویری قطع شد</string>
     <string name="CallMessageVideoIncomingDeclined">تماس تصویری رد شد</string>
     <string name="CallMessageWithDuration">%1$s (%2$s)</string>
     <string name="NoRecentCalls">تماس اخیری ندارید</string>
@@ -864,7 +864,7 @@
     <string name="PinnedMessagesCount_other">%1$d پیام سنجاق‌شده</string>
     <string name="AccDescrRoundVideo">پیام ویدیویی</string>
     <string name="AccActionDownload">دانلود</string>
-    <string name="AccActionCancelDownload">انصراف دانلود</string>
+    <string name="AccActionCancelDownload">توقف دانلود</string>
     <string name="AccDescrStartRecording">شروع ضبط</string>
     <string name="AccDescrStopRecording">توقف ضبط</string>
     <string name="AccDescrLockRecording">قفل کردن ضبط</string>

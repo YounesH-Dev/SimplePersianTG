@@ -287,9 +287,9 @@
     <string name="TerminateAllSessions">قطع کردن همه دستگاه‌های دیگر</string>
     <string name="ClearOtherSessionsHelp">همه دستگاه‌های دیگر به‌جز این گوشی خارج می‌شوند.</string>
     <string name="TerminateSessionQuestion">این دستگاه قطع شود؟</string>
-    <string name="TerminateIncompleteSessionQuestion">این تلاش ورود انصراف شود؟</string>
+    <string name="TerminateIncompleteSessionQuestion">این تلاش ورود متوقف شود؟</string>
     <string name="TerminateSession">قطع کردن دستگاه</string>
-    <string name="TerminateIncompleteSession">انصراف تلاش ورود</string>
+    <string name="TerminateIncompleteSession">بستن تلاش ورود</string>
     <string name="AreYouSureSessions">آیا مطمئنید همه دستگاه‌های دیگر را قطع کنید؟</string>
     <string name="Everybody">همه</string>
     <string name="MyContacts">دفتر تلفن من</string>
@@ -434,7 +434,7 @@
     <string name="CallOngoingIncoming">تماس در حال انجام</string>
     <string name="CallOngoingOutgoing">تماس در حال انجام</string>
     <string name="MissedCall">جواب ندادید</string>
-    <string name="CallMessageOutgoingMissed">تماس انصرافشده</string>
+    <string name="CallMessageOutgoingMissed">تماس قطع‌شده</string>
     <string name="CallMessageIncomingDeclined">تماس ردشده</string>
     <string name="Declined">رد شد</string>
     <string name="DeclineCall">رد کردن</string>
@@ -458,7 +458,7 @@
     <string name="VoipExchangingKeysShort">در حال امن‌سازی</string>
     <string name="VoipEstablishing">دارد وصل می‌شود...</string>
     <string name="VoipEnded">تماس تمام شد</string>
-    <string name="VoipCancelled">تماس انصراف شد</string>
+    <string name="VoipCancelled">تماس قطع شد</string>
     <string name="VoipDeclined">تماس رد شد</string>
     <string name="VoipMissed">تماس بی‌جواب</string>
     <string name="VoipMissedOutgoing">تماس بی‌جواب</string>
